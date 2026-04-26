@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "name": "joker-card-game",
+  "builds": [
+    { "src": "frontend/index.html", "use": "@vercel/static" },
+    { "src": "frontend/**/*", "use": "@vercel/static" },
+    { "src": "bg.png", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/bg.png", "dest": "/bg.png" },
+    { "src": "/(.*)", "dest": "/frontend/index.html" }
+  ]
+}
